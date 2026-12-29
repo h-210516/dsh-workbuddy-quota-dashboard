@@ -1,0 +1,3 @@
+- insert:
+    - id: workbuddy-quota-dashboard
+      name: '@local/workbuddy-quota-dashboard'

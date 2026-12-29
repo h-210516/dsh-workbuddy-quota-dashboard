@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "WorkBuddy Quota Dashboard",
+    "description": "Shows WorkBuddy CN credits remaining, used this cycle, used in the current conversation, a package breakdown, and DSH turn usage below the composer."
+  }
+}

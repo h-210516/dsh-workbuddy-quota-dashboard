@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "WorkBuddy 额度看板",
+    "description": "在输入框下方显示 WorkBuddy CN 额度的剩余、本期已用、当前对话已用和套餐明细，并展示连接器记录的 DSH 对话消耗。"
+  }
+}
